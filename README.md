@@ -1,37 +1,59 @@
-# Anthropic Economic Index Analysis
+## Longitudinal Analysis of Claude Usage Patterns
 
-## Dataset
+### Research Objective
 
-This project uses data from the **Anthropic Economic Index (AEI)**, specifically the September 15, 2025 Third Anthropic Economic Index Release.
+This analysis examines changes in reported Claude usage across O*NET tasks and occupational categories using selected Anthropic Economic Index releases published between September 2025 and June 2026.
 
-The project uses two types of AEI data:
+### Data
 
-- Claude.ai usage data
-- First-party API (1P API) usage data
+The analysis includes five collection periods:
 
-The raw datasets cover the period **August 4, 2025 through August 11, 2025**.
+- August 2025
+- November 2025
+- February 2026
+- April 2026
+- May 2026
 
-## Research Question
+A longitudinal dataset containing 873 matched O*NET tasks was constructed across all five periods. Additionally, 22 major SOC occupational groups were matched across the available August, April, and May occupation datasets.
 
-**Do consumers and businesses use AI differently on the same tasks?**
+### Methodology
 
-This project compares patterns of AI use across Claude.ai and first-party API usage, focusing on task categories and collaboration patterns.
+- Data cleaning and harmonization
+- Task matching across release periods
+- Descriptive statistical analysis
+- Percentage-point change analysis
+- Spearman rank correlation
+- Friedman test
+- Wilcoxon signed-rank test
+- Kendall's W effect size
+- Rank-biserial correlation
+- Occupational distribution normalization
+- Data visualization
 
-## Dataset Source
+### Key Findings
 
-The dataset was obtained from Anthropic's official Anthropic Economic Index release and accompanying GitHub repository.
+- Task usage rankings were strongly correlated within the earlier and later release groups.
+- Lower correlations were observed across the release methodology transition.
+- Exploratory statistical tests identified systematic differences within the two release groups.
+- Computer and mathematical occupations remained the highest-ranked occupational category.
+- Sales, creative activities, management, and business had higher normalized occupational shares in the newer release.
 
-**Release:** Third Anthropic Economic Index Release, September 15, 2025
+### Limitations
 
-**Primary source:** Anthropic Economic Index
+Differences in reporting precision, classification, sampling methodology, and product coverage limit direct comparisons across releases. Occupation-level records were unavailable in the inspected November and February datasets. Statistical tests are exploratory because task observations may not be independent.
 
-## Project Structure
+Normalized occupational percentages describe relative shares among classified groups and do not eliminate methodological differences.
 
-```text
-Capstone_Anthropic-
-├── data/                  # Raw datasets (not committed to Git)
-├── notebooks/             # Analysis notebooks
-├── src/                   # Reusable analysis scripts
-├── NOTES.md               # Dataset notes and verification results
-├── PROFILE.md             # Exploratory data profile
-└── README.md              # Project documentation
+### Reproducing the Final Analysis
+
+Run the following scripts from the project root after preparing the required datasets:
+
+```powershell
+python src/build_longitudinal_dataset.py
+python src/final_task_analysis.py
+python src/statistical_analysis.py
+python src/final_occupation_analysis.py
+python src/final_occupation_validation.py
+```
+
+Results are saved in the outputs directory, and visualizations are saved in the figures directory.
