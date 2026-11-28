@@ -171,3 +171,25 @@ Alternative Hypothesis (H₁): There is a systematic change in the distribution 
 -Select and conduct appropriate statistical tests after confirming measurement comparability.
 
 -ocument limitations and begin drafting the results and methodology sections.
+
+11/9-11/29
+
+# Final Occupation Validation
+
+-Successfully matched 22 major occupational groups across August 2025, April 2026, and May 2026.
+
+-Identified differences in classified occupation percentage totals across collection periods.
+
+-Normalized occupational percentages to establish a consistent relative distribution among classified groups.
+
+-Confirmed that the lower relative share of computer and mathematical occupations persisted after normalization.
+
+-Identified higher relative shares for sales, creative activities, management, and business in the newer release.
+
+=Generated the final normalized occupation comparison dataset and visualization.
+
+-Documented methodological limitations affecting cross-release comparisons.
+
+-Completed the planned task-level and occupation-level analyses for the selected releases.
+
+-Worked on final presentation. 

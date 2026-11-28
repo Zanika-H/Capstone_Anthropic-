@@ -1,0 +1,3 @@
+test,periods,statistic,p_value,effect_size,effect_size_type,decision
+Friedman,Aug-Nov-Feb,98.76975945017148,3.5679539947383077e-22,0.05656916348807072,Kendall's W,Reject H0
+Wilcoxon,Apr-May,4077.0,4.1881766562678506e-13,0.5733124018838305,Rank-biserial correlation,Reject H0
